@@ -32,7 +32,7 @@ const seriesList = [
     reverse: false,
     description: 'XXIV Республиканская спартакиада «ТехноСпорт» · 06.06.2026',
     frames: [
-      { src: 'images/3.JPG', title: 'Спартакиада «ТехноСпорт» — 01', location: 'Brest, BY' },
+      { src: 'images/line.JPG', title: 'Спартакиада «ТехноСпорт» — 01', location: 'Brest, BY' },
       { src: 'images/stair.JPG', title: 'Спартакиада «ТехноСпорт» — 02', location: 'Brest, BY' },
       { src: 'images/infront2.JPG', title: 'Спартакиада «ТехноСпорт» — 03', location: 'Brest, BY' }
     ]
