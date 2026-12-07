@@ -110,7 +110,6 @@ const archiveFolders = [
       { src: 'images/5.jpg', title: 'DUSK DUO — 05', location: 'Brest, BY' }
     ]
   }
-];
 
 /**
  * 3. СТАТЬИ И ЗАМЕТКИ (видны всем посетителям сайта)
