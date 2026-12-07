@@ -54,13 +54,13 @@ const seriesList = [
       { src: 'images/meeting.JPG', title: 'DOSAAF — 07', location: 'Brest, BY' },
       { src: 'images/inclass.JPG', title: 'DOSAAF — 08', location: 'Brest, BY' },
       { src: 'images/portrait.JPG', title: 'DOSAAF — 09', location: 'Brest, BY' },
-      { src: 'images/farewell.JPG', title: 'DOSAAF — 10', location: 'Brest, BY' },
+      { src: 'images/farewell.JPG', title: 'DOSAAF — 10', location: 'Brest, BY' }
     ]
   }
 ];
 
 /**
- * Archive)
+ * Archive
  * category: 'automotive' | 'reportage' | 'travel'
  */
 const archiveFolders = [
@@ -75,7 +75,7 @@ const archiveFolders = [
       { src: 'images/lancialow.jpg', title: ' YOUNGTIMER — 01', location: 'Brest, BY' },
       { src: 'images/lancia3x4.jpg', title: 'YOUNGTIMER — 02', location: 'Brest, BY' },
       { src: 'images/lanciabfront.jpg', title: 'YOUNGTIMER — 03', location: 'Brest, BY' },
-      { src: 'images/lancianme.jpg', title: 'YOUNGTIMER — 04', location: 'Brest, BY' },
+      { src: 'images/lancianme.jpg', title: 'YOUNGTIMER — 04', location: 'Brest, BY' }
     ]
   },
   {
@@ -92,24 +92,25 @@ const archiveFolders = [
       { src: 'images/shadows.jpg', title: ' Slovenia — 04', location: 'Radovljica, SL' },
       { src: 'images/dog.jpg', title: ' Slovenia — 05', location: 'Radovljica, SL' },
       { src: 'images/river.jpg', title: ' Slovenia — 06', location: 'Radovljica, SL' },
-      { src: 'images/bohinj.jpg', title: ' Slovenia — 07', location: 'Radovljica, SL' },
+      { src: 'images/bohinj.jpg', title: ' Slovenia — 07', location: 'Radovljica, SL' }
     ]
   },
- {
-    id: 'folder-dusk-duo',
-    title: 'DUSK DUO // M-RENT',
+  {
+    id: 'folder-dusk duo',
+    title: 'DUSK DUO//M-RENT',
     category: 'automotive',
     location: 'Brest, BY',
     date: 'Autumn 2026',
     cover: 'images/dusk1.JPG',
     frames: [
-      { src: 'images/1.jpg', title: 'DUSK DUO — 01', location: 'Brest, BY' },
-      { src: 'images/2.jpg', title: 'DUSK DUO — 02', location: 'Brest, BY' },
-      { src: 'images/3.jpg', title: 'DUSK DUO — 03', location: 'Brest, BY' },
-      { src: 'images/4.jpg', title: 'DUSK DUO — 04', location: 'Brest, BY' },
-      { src: 'images/5.jpg', title: 'DUSK DUO — 05', location: 'Brest, BY' }
+      { src: 'images/1.jpg', title: ' DUSK DUO — 01', location: 'Brest, BY' },
+      { src: 'images/2.jpg', title: ' DUSK DUO — 02', location: 'Brest, BY' },
+      { src: 'images/3.jpg', title: ' DUSK DUO — 03', location: 'Brest, BY' },
+      { src: 'images/4.jpg', title: ' DUSK DUO — 04', location: 'Brest, BY' },
+      { src: 'images/5.jpg', title: ' DUSK DUO — 05', location: 'Brest, BY' }
     ]
   }
+];
 
 /**
  * 3. СТАТЬИ И ЗАМЕТКИ (видны всем посетителям сайта)
@@ -131,6 +132,7 @@ const defaultArticles = [
     ]
   }
 ];
+
 const LOCAL_ARTICLES_KEY = 'portfolio-custom-articles-v1';
 
 function getStoredArticles() {
