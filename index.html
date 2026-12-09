@@ -1,0 +1,322 @@
+/** by al8v.zx */
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio '26 — al8v.zx | Brest, BY</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV & THEME -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#slide-01" class="brand">PORTFOLIO '26</a>
+      <div class="topbar-right">
+        <nav class="topnav">
+          <a href="#slide-01">01 Cover</a>
+          <a href="#slide-02">02 Index</a>
+          <a href="#slide-03">03 About</a>
+          <a href="#series-01">04 Series</a>
+          <a href="#slide-work">05 Archive</a>
+          <a href="#slide-notes">06 Notes</a>
+          <a href="#slide-contact">07 Contact</a>
+        </nav>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch theme">
+          DARK
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="deck">
+
+    <!-- 01. COVER -->
+    <section class="slide slide-cover" id="slide-01">
+      <div class="container slide-inner">
+        <div class="cover-header">
+          <h1 class="display-title">
+            al8vzx<br />
+            <span class="muted-slash">/Portfolio ’26</span>
+          </h1>
+          <div class="cover-badge">
+            <span>BREST, BY</span>
+            <span>REPORTAGE &bull; AUTOMOTIVE &bull; TRAVEL</span>
+          </div>
+        </div>
+
+        <div class="cover-bottom">
+          <p class="meta-text">
+            Документальный взгляд, динамика и честный свет без лишней постановки.
+          </p>
+          <a href="#slide-02" class="scroll-hint">Scroll down ↓</a>
+        </div>
+
+        <div class="slide-footer">
+          <span>al8v.zx</span>
+          <span>PAGE 01</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. INDEX -->
+    <section class="slide slide-index" id="slide-02">
+      <div class="container slide-inner">
+        <div class="index-layout">
+          <div class="index-left">
+            <h2 class="section-title">Index</h2>
+            <p class="index-sub">Навигация по разделам портфолио, избранным сериям, архиву съёмок и заметкам.</p>
+          </div>
+
+          <div class="index-right" id="index-list"></div>
+        </div>
+
+        <div class="slide-footer">
+          <span>PORTFOLIO '26</span>
+          <span>PAGE 02</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. ABOUT ME -->
+    <section class="slide slide-about" id="slide-03">
+      <div class="container slide-inner">
+        <div class="about-layout">
+          <div class="about-text-col">
+            <h2 class="section-title">About Me</h2>
+            <p class="about-lead">
+              Привет! Я фотограф из Бреста. Снимаю автомобильную культуру, уличные репортажи и кадры из путешествий.
+            </p>
+            <p class="about-body">
+              Раньше были картинг и трассы, скейтборд и объёмное моделирование, которые со временем превратились в главный интерес — смотреть на мир через кадр. Сейчас снимаю автомобильную культуру, репортаж и путешествия, стараясь сохранять честный свет, динамику и атмосферу момента без лишней драмы.
+            </p>
+
+            <div class="focus-grid">
+              <div class="focus-box">
+                <span class="focus-label">01 / GENRE</span>
+                <strong>Automotive</strong>
+              </div>
+              <div class="focus-box">
+                <span class="focus-label">02 / GENRE</span>
+                <strong>Reportage</strong>
+              </div>
+              <div class="focus-box">
+                <span class="focus-label">03 / GENRE</span>
+                <strong>Travel</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-photo-col">
+            <img src="images/mesub.jpg" alt="Portrait" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="slide-footer">
+          <span>ABOUT &amp; FOCUS</span>
+          <span>PAGE 03</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04–05. MAIN SERIES (генерируются из seriesList в script.js) -->
+    <div id="series-container"></div>
+
+    <!-- 06. ARCHIVE FOLDERS -->
+    <section class="slide slide-archive" id="slide-work">
+      <div class="container slide-inner">
+        <div class="archive-header">
+          <div>
+            <h2 class="section-title">Series Archive</h2>
+            <p class="archive-sub">Папки со съёмками. Нажми на любую серию, чтобы пролистать все кадры.</p>
+          </div>
+          <div class="filters" id="filter-buttons">
+            <button type="button" class="filter-btn active" data-filter="all">All <span id="count-all">0</span></button>
+            <button type="button" class="filter-btn" data-filter="automotive">Automotive <span id="count-automotive">0</span></button>
+            <button type="button" class="filter-btn" data-filter="reportage">Reportage <span id="count-reportage">0</span></button>
+            <button type="button" class="filter-btn" data-filter="travel">Travel <span id="count-travel">0</span></button>
+          </div>
+        </div>
+
+        <div class="folders-grid" id="archive-folders"></div>
+
+        <div class="slide-footer">
+          <span>SERIES FOLDERS</span>
+          <span id="archive-page-num">PAGE 06</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07. JOURNAL & NOTES (Писательский блок + кнопка "+") -->
+    <section class="slide slide-notes" id="slide-notes">
+      <div class="container slide-inner">
+        <div class="archive-header">
+          <div>
+            <h2 class="section-title">Journal &amp; Notes</h2>
+            <p class="archive-sub">Разборы съёмок, истории с трасс и команд, гайды для клиентов.</p>
+          </div>
+          <button type="button" class="btn-add-note" id="open-editor-btn" title="Новая заметка">+</button>
+        </div>
+
+        <div class="articles-grid" id="articles-grid"></div>
+
+        <div class="slide-footer">
+          <span>NOTES &amp; STORIES</span>
+          <span id="notes-page-num">PAGE 07</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08. FOOTER & CONTACTS -->
+    <section class="slide slide-outro" id="slide-contact">
+      <div class="container slide-inner">
+        <div class="outro-top">
+          <h2 class="display-title">Thank You!</h2>
+          <div class="outro-thumbs">
+            <img src="images/M1.jpg" alt="" loading="lazy" />
+            <img src="images/M2.JPG" alt="" loading="lazy" />
+            <img src="images/M3.jpg" alt="" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="outro-bottom">
+          <div class="outro-label">Contact Information</div>
+          <div class="outro-contacts">
+            <div class="contact-row">
+              <span>Location</span>
+              <strong>Brest, Belarus</strong>
+            </div>
+            <div class="contact-row">
+              <span>Telegram</span>
+              <a href="https://t.me/al8vzx" target="_blank" rel="noopener">@al8vzx ↗</a>
+            </div>
+            <div class="contact-row">
+              <span>Instagram</span>
+              <a href="https://www.instagram.com/al8v.zx?hvrq=MXJ1YmI4bzEwaDV5Mg==" target="_blank" rel="noopener">@al8v.zx ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="slide-footer">
+          <span>&copy; 2026 al8v.zx</span>
+          <a href="#slide-01" class="back-top">BACK TO TOP ↑</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Аккуратная плашка связи -->
+  <aside class="floating-contact" id="floating-contact" aria-label="Быстрая связь">
+    <div class="floating-box" id="floating-box">
+      <a href="https://t.me/al8vzx" target="_blank" rel="noopener" class="float-btn float-btn-main" title="Написать в Telegram">
+        <span>TG</span>
+        <span>↗</span>
+      </a>
+      <a href="https://www.instagram.com/al8v.zx?hvrq=MXJ1YmI4bzEwaDV5Mg==" target="_blank" rel="noopener" class="float-btn" title="Написать в Instagram">
+        <span>INST</span>
+        <span>↗</span>
+      </a>
+      <button type="button" class="floating-close" id="floating-hide-btn" title="Свернуть">&times;</button>
+    </div>
+
+    <button type="button" class="floating-pill is-hidden" id="floating-show-btn" title="Открыть связь">
+      <span>TG</span>
+    </button>
+  </aside>
+
+  <!-- Модальное окно чтения статьи -->
+  <div class="modal-overlay" id="article-reader-modal" aria-hidden="true">
+    <div class="modal-sheet reader-sheet">
+      <div class="modal-top">
+        <span class="modal-kicker" id="reader-meta"></span>
+        <button type="button" class="modal-close" id="close-reader-btn">&times;</button>
+      </div>
+      <h2 class="reader-title" id="reader-title"></h2>
+      <div class="reader-cover" id="reader-cover-wrap">
+        <img id="reader-cover" src="" alt="" />
+      </div>
+      <div class="reader-body" id="reader-body"></div>
+      <div class="reader-actions" id="reader-actions"></div>
+    </div>
+  </div>
+
+  <!-- Модальное окно редактора по кнопке "+" -->
+  <div class="modal-overlay" id="article-editor-modal" aria-hidden="true">
+    <div class="modal-sheet editor-sheet">
+      <div class="modal-top">
+        <span class="modal-kicker">NEW NOTE / EDITOR</span>
+        <button type="button" class="modal-close" id="close-editor-btn">&times;</button>
+      </div>
+      <h2 class="reader-title">Новая заметка</h2>
+
+      <form id="article-form" class="editor-form">
+        <label class="field-label">
+          Заголовок
+          <input type="text" id="art-title" required placeholder="Например: Как заехал на этап и снял серию" />
+        </label>
+
+        <div class="editor-row">
+          <label class="field-label">
+            Рубрика / тег
+            <input type="text" id="art-tag" value="Field Note" placeholder="Backstage / Client Guide / Story" />
+          </label>
+          <label class="field-label">
+            Привязать серию или папку
+            <select id="art-series-link">
+              <option value="">Без привязки</option>
+            </select>
+          </label>
+        </div>
+
+        <label class="field-label">
+          Путь к обложке (необязательно — если пусто, возьмётся из привязанной серии)
+          <input type="text" id="art-cover" placeholder="images/cage1.JPG" />
+        </label>
+
+        <label class="field-label">
+          Отдельные кадры для статьи (по одному пути на строку, необязательно)
+          <textarea id="art-custom-frames" rows="3" placeholder="images/cage1.JPG&#10;images/vanya.JPG"></textarea>
+        </label>
+
+        <label class="field-label">
+          Текст (абзацы разделяй пустой строкой)
+          <textarea id="art-content" rows="7" required placeholder="Напиши разбор съёмки, опыт работы в команде или советы для клиентов..."></textarea>
+        </label>
+
+        <div class="editor-footer">
+          <button type="submit" class="btn-open-series">Опубликовать</button>
+          <button type="button" class="filter-btn" id="copy-article-json-btn">Скопировать код для script.js</button>
+        </div>
+        <p class="editor-hint" id="editor-status">
+          Заметка сразу появится на сайте в этом браузере. Чтобы она была видна всем посетителям, скопируй код в defaultArticles в script.js.
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-btn lb-close" id="lb-close" title="Закрыть (Esc)">&times;</button>
+    <button class="lb-btn lb-prev" id="lb-prev" title="Назад">&#8592;</button>
+    <button class="lb-btn lb-next" id="lb-next" title="Вперед">&#8594;</button>
+
+    <div class="lb-content">
+      <img id="lb-img" src="" alt="" />
+      <div class="lb-caption">
+        <div>
+          <strong id="lb-title"></strong> &mdash; <span id="lb-location"></span>
+        </div>
+        <div id="lb-counter"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
